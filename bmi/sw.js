@@ -1,5 +1,5 @@
 /* BMI & Pregnancy Weight Gain: offline cache. Bump the version when files change. */
-const PREFIX='bmi-v',C=PREFIX+'1.1';
+const PREFIX='bmi-v',C=PREFIX+'1.2';
 const A=['./','./index.html','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(A)).then(()=>self.skipWaiting()))});
 /* remove only this app's own older caches; other apps on the same site keep theirs */
